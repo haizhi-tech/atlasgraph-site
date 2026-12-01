@@ -476,6 +476,11 @@
     .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; color: var(--muted); font-size: 12px; }
     .footer-brand { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 760; }
     .footer-brand img { width: 23px; height: 23px; object-fit: contain; }
+    .footer-link { min-height: 36px; display: inline-flex; align-items: center; gap: 5px; color: var(--ink); font-weight: 640; white-space: nowrap; transition: color 180ms ease; }
+    .nowrap { white-space: nowrap; }
+    .footer-link svg { flex: none; width: 13px; height: 13px; color: var(--muted); transition: color 180ms ease; }
+    .footer-link:hover, .footer-link:hover svg { color: var(--blue-dark); }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
     .reveal { opacity: 0; transform: translateY(22px); transition: opacity 600ms ease, transform 600ms ease; }
     .reveal.is-visible { opacity: 1; transform: none; }
@@ -897,7 +902,7 @@
           <h2 data-zh="从一张关键业务图开始，建立企业的图模融合能力" data-en="Start with one critical business graph and build your Graph-LLM capability">从一张关键业务图开始，建立企业的图模融合能力</h2>
           <p data-zh="与 Atlas 团队讨论图数据库、GraphRAG 或 Agent Harness 的落地路径。" data-en="Talk with the Atlas team about your path to graph databases, GraphRAG, or Agent Harness.">与 Atlas 团队讨论图数据库、GraphRAG 或 Agent Harness 的落地路径。</p>
         </div>
-        <a class="button" href="mailto:Business@stargraph.cn"><span data-zh="联系 Atlas 团队" data-en="Contact Atlas">联系 Atlas 团队</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+        <a class="button" href="mailto:atlas@stargraph.cn"><span data-zh="联系 Atlas 团队" data-en="Contact Atlas">联系 Atlas 团队</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
       </div>
     </section>
   </main>
@@ -905,8 +910,9 @@
   <footer>
     <div class="footer-inner shell">
       <span class="footer-brand"><img src="images/AtlasGraph-logo-256.png" alt="">Atlas</span>
-      <span data-zh="Graph-LLM Fusion Infrastructure · 图数据、语义推理与可控执行" data-en="Graph-LLM Fusion Infrastructure · Graph data, semantic reasoning, and governed execution">Graph-LLM Fusion Infrastructure · 图数据、语义推理与可控执行</span>
-      <span>© 2026 Atlas</span>
+      <span><span data-zh="联系方式" data-en="Contact">联系方式</span> <span class="nowrap">400-063-9966</span> <span data-zh="或" data-en="or">或</span> <span class="nowrap">400-604-6699</span></span>
+      <a class="footer-link" href="https://haizhi.com" target="_blank" rel="noopener"><span data-zh="海致科技集团" data-en="Haizhi Group">海致科技集团</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 4H5.6C4.7 4 4 4.7 4 5.6v8.8c0 .9.7 1.6 1.6 1.6h8.8c.9 0 1.6-.7 1.6-1.6V12M11 4h5v5M16 4l-8 8"/></svg><span class="visually-hidden" data-zh="（在新标签页打开）" data-en="(opens in a new tab)">（在新标签页打开）</span></a>
+      <span class="nowrap" data-zh="电子邮箱 atlas@stargraph.cn" data-en="Email atlas@stargraph.cn">电子邮箱 atlas@stargraph.cn</span>
     </div>
   </footer>
 
